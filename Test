@@ -1,0 +1,1 @@
+python -c "from transformers import AutoTokenizer, AutoModelForSequenceClassification; p=r'C:\Users\2000209445\Desktop\FINTEL_UPDATE\silver_news\models\finbert'; t=AutoTokenizer.from_pretrained(p,local_files_only=True); m=AutoModelForSequenceClassification.from_pretrained(p,local_files_only=True); print(m.config.id2label); print('FINBERT LOADED SUCCESSFULLY')"
